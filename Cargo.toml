@@ -8,6 +8,9 @@ repository = "https://github.com/SuperInstance/lau-morse-homology-agents"
 keywords = ["morse-theory", "homology", "agents", "fitness-landscape", "topology"]
 categories = ["mathematics", "science"]
 
+homepage = "https://github.com/SuperInstance/lau-morse-homology-agents"
+documentation = "https://docs.rs/lau-morse-homology-agents"
+readme = "README.md"
 [dependencies]
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 serde = { version = "1", features = ["derive"] }
